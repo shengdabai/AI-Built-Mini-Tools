@@ -4,7 +4,7 @@
 
 ## Try a tool / 先试一个工具
 
-- **Online / 在线：** [Open HSK Level Checker / 打开 HSK 难度检查器](https://shengdabai.github.io/AI-Built-Mini-Tools/tools/hsk-level-checker/). Click **载入示例**, then **检查** to see a result without entering your own text.
+- **Online / 在线：** [Open HSK Level Checker / 打开 HSK 难度检查器](https://shengdabai.github.io/AI-Built-Mini-Tools/tools/hsk-level-checker/). On a blank page, click **载入示例** to load and check sample text automatically. To avoid replacing your own text, try it in a private window.
 - **Local / 本地：** Download and unzip the whole repository, then open [`tools/hsk-level-checker/index.html`](tools/hsk-level-checker/index.html) in your browser. Keep the folder structure intact: some tools load shared scripts or data. 下载整个仓库后打开具体工具的 `index.html`，不要只复制单个 HTML。
 - **Browse / 浏览：** [Open the online catalog / 打开在线目录](https://shengdabai.github.io/AI-Built-Mini-Tools/). In the table below, the tool name links to its source; **open** launches the hosted version.
 
@@ -152,7 +152,7 @@ cd tools/hsk-level-checker && node shots.cjs
 
 ## 中文说明
 
-58 个纯前端小工具：双击 `index.html` 即用，不联网、不登录、无后端、无埋点，数据只存在浏览器本地，多数工具可导出导入 JSON。每个工具都是先写 `SPEC.md`，再由 AI 编程 Agent（Claude Code 与 Codex）实现、写单元测试、用 Playwright 脚本操作真实页面验收。目录里保留了规格、测试和验证记录，方便你照着这套方法做自己的工具。
+58 个前端小工具，无需登录。下载完整仓库后，打开具体工具的 `index.html`；上面的 HSK 示例可离线运行，部分在线工具会加载静态资源。本地和在线版不共享已保存的数据，请查对应工具的备份说明。多数工具目录保留了规格和测试，浏览器验收材料因工具而异。
 
 示例数据全部是合成的。部分工具把李笑来公开文章里的概念（复利、出售时间、注意力、概念卡片、半秒脚本）做成了可计算的小工具，是我的理解，不代表他本人观点。
 
