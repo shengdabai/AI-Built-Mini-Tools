@@ -1,10 +1,14 @@
 # ai-built-mini-tools
 
-**58 small, offline, zero-backend browser tools, each built with AI coding agents (Claude Code and Codex) from a written spec, with unit tests and a scripted browser check.**
+**58 browser tools built with AI coding agents, with Simplified Chinese interfaces and no account required.**
 
-Open any `tools/<name>/index.html` by double-clicking it, or try them online: **[https://shengdabai.github.io/AI-Built-Mini-Tools/](https://shengdabai.github.io/AI-Built-Mini-Tools/)**
+## Try a tool / 先试一个工具
 
-No login, no server, no tracking, no network requests. Data stays in your browser's `localStorage`. Most tools export and import JSON backups; each tool's `README.md` lists its export formats and limits. The interfaces are in Simplified Chinese.
+- **Online / 在线：** [Open HSK Level Checker / 打开 HSK 难度检查器](https://shengdabai.github.io/AI-Built-Mini-Tools/tools/hsk-level-checker/). Click **载入示例**, then **检查** to see a result without entering your own text.
+- **Local / 本地：** Download and unzip the whole repository, then open [`tools/hsk-level-checker/index.html`](tools/hsk-level-checker/index.html) in your browser. Keep the folder structure intact: some tools load shared scripts or data. 下载整个仓库后打开具体工具的 `index.html`，不要只复制单个 HTML。
+- **Browse / 浏览：** [Open the online catalog / 打开在线目录](https://shengdabai.github.io/AI-Built-Mini-Tools/). In the table below, the tool name links to its source; **open** launches the hosted version.
+
+Online and local copies do not share saved data. If a tool supports export and import, use those controls to move a backup; check that tool's README for formats and limits. Some hosted tools fetch bundled assets, such as the example cases for Hype Buster Cards. 本地与在线版不自动同步数据；需要迁移时，先确认对应工具支持的备份格式。
 
 ## Why this exists
 
@@ -13,10 +17,8 @@ These tools are the output of an experiment: how far can one person get by writi
 - `SPEC.md` — the brief the agent built from: user, core tasks, rules, edge cases.
 - `core.js` — pure logic with no DOM access, so it can be unit-tested in Node.
 - `tests/` — `node --test` unit tests for `core.js`.
-- `shots.cjs` — a Playwright script that drives the real page (load sample → main flow → export → clear), fails on any console error, checks there is no horizontal overflow on desktop and phone widths, and saves screenshots.
+- Browser checks (such as `shots.cjs` for HSK Level Checker) exercise a tool in Playwright. Commands, assertions, and screenshot output vary by tool.
 - `README.md` — behaviour notes, known limits and the verification log.
-
-Across the collection there are about 1,701 test cases.
 
 ## Tools
 
